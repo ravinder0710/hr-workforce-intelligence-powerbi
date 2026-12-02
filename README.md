@@ -2,6 +2,7 @@
 ### Rule-Based Talent Governance, Burnout Early-Warning & >60% Faster Executive Evaluation
 **Stack:** Microsoft Power BI · Power Query (M) · DAX · Excel Data Modeling · Human Capital Analytics
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/hr-project.html)
 [![Power BI](https://img.shields.io/badge/Power_BI-6_Page_Interactive_Suite-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![DAX](https://img.shields.io/badge/DAX-Dynamic_Measures_&_Rules-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
 [![Power Query](https://img.shields.io/badge/Power_Query-M_Code_ETL_&_Banding-yellow?style=for-the-badge)]()
@@ -256,8 +257,10 @@ hr-workforce-intelligence-powerbi/
 ## 👨‍💼 Author & Contact
 
 **Ravinder Gupta**  
-*Data Analyst | Business Intelligence & Human Capital Analytics Specialist*  
+*Independent Analytics Consultant | Data & BI Analyst*  
 
 - 📍 **Location:** Gurugram (Delhi-NCR), India  
+- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
+- 💼 **LinkedIn:** [linkedin.com/in/ravinder-gupta-da](https://www.linkedin.com/in/ravinder-gupta-da)  
 - 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
 - 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
